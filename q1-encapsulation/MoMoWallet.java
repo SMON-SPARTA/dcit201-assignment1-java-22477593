@@ -1,4 +1,4 @@
-// Name: Agyemang Simon Tweneboah | Student ID: <studentID> | Question 1
+// Name: Agyeman Tweneboah Simon | Student ID: 22477593 | Question 1
 public class MoMoWallet {
     public static final double DAILY_LIMIT = 5000.0;
 
